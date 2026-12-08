@@ -31,10 +31,10 @@ visibility pack
 ########################################
 track WT_IE2
 type bigWig
-shortLabel WT_IE2
-longLabel WT_IE2
+shortLabel WT
+longLabel WT 72h IE2 DFF-ChIP
 visibility full
-color=139,0,0
+color 139,0,0
 autoScale on
 alwaysZero on
 bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/WT-72h-IE2_virus.bw
