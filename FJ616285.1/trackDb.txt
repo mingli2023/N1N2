@@ -29,6 +29,17 @@ shortLabel MIE
 visibility pack
 
 ########################################
+track WT_IE2
+type bigWig
+shortLabel WT_IE2
+longLabel WT_IE2
+visibility full
+color=139,0,0
+autoScale on
+alwaysZero on
+bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/WT-72h-IE2_virus.bw
+
+########################################
 
 track IE2_overlay
 container multiWig
