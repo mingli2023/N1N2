@@ -39,36 +39,14 @@ autoScale on
 alwaysZero on
 bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/WT-72h-IE2_virus.bw
 
-########################################
-
-track IE2_overlay
-container multiWig
-shortLabel IE2
-longLabel IE2 DFF-ChIP WT vs TATAm
-aggregate transparentOverlay
-showSubtrackColorOnUi on
-visibility full
-type bigWig
-alwaysZero on
-autoScale on
-
-########################################
-
-track WT_IE2
-parent IE2_overlay
-shortLabel WT
-longLabel WT 72h IE2 DFF-ChIP
-type bigWig
-color=139,0,0
-bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/WT-72h-IE2_virus.bw
-
-########################################
+##########
 
 track TATAm_IE2
-parent IE2_overlay
+type bigWig
 shortLabel TATAm
 longLabel TATAm 72h IE2 DFF-ChIP
-type bigWig
-color=240,180,180
+visibility full
+color 240,180,180
+autoScale on
+alwaysZero on
 bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/TATAm-72h-IE2_virus.bw
-
