@@ -77,7 +77,8 @@ parent IE2_overlay
 type bigWig
 bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/WT-72h-IE2_virus.bw
 shortLabel WT
-color 0,0,255
+color 0,0,180
+altColor 0,0,180
 
 ########################################
 
@@ -86,6 +87,7 @@ parent IE2_overlay
 type bigWig
 bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/TATAm-72h-IE2_virus.bw
 shortLabel TATAm
-color 255,0,0
+color 255,140,0
+ltColor 255,140,0
 
 ########################################
