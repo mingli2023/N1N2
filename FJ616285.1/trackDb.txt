@@ -90,4 +90,67 @@ shortLabel TATAm
 color 255,51,0
 ltColor 255,51,0
 
+##########
+
+track WT_TBP
+type bigWig 0 1000
+visibility full
+bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/WT-72h-TBP_virus.bw
+longLabel WT 72h TBP DFF-ChIP
+shortLabel WT_TBP
+negateValues off
+color 204,236,255
+altColor 204,236,255
+alwaysZero on
+autoScale on
+maxHeightPixels 128:128:16
+
+##########
+
+track TATAm_TBP
+type bigWig 0 1000
+visibility full
+bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/TATAm-72h-TBP_virus.bw
+longLabel TATAm 72h TBP DFF-ChIP
+shortLabel TATAm_TBP
+negateValues off
+color 34,34,255
+altColor 34,34,255
+alwaysZero on
+autoScale on
+maxHeightPixels 128:128:16
+
+##########
+
+track TBP_overlay
+container multiWig
+shortLabel TBPOverlay
+longLabel TBP WT vs TATAm
+aggregate transparentOverlay
+showSubtrackColorOnUi on
+visibility full
+type bigWig
+alwaysZero on
+
 ########################################
+
+track WT_TBP_overlay
+parent TBP_overlay
+type bigWig
+bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/WT-72h-TBP_virus.bw
+shortLabel WT TBP
+color 204,236,255
+altColor 204,236,255
+
+########################################
+
+track TATAm_TBP_overlay
+parent TBP_overlay
+type bigWig
+bigDataUrl https://raw.githubusercontent.com/mingli2023/N1N2/master/FJ616285.1/TATAm-72h-TBP_virus.bw
+shortLabel TATAm TBP
+color 34,34,255
+ltColor 34,34,255
+
+########################################
+
